@@ -1,0 +1,19 @@
+{
+  "name": "luvcoffee",
+  "version": "1.0.0",
+  "description": "my coffee app",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "node",
+    "luv"
+  ],
+  "author": "Luv Nichat",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0"
+  }
+}
